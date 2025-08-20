@@ -1,0 +1,16 @@
+[project]
+name = "debugging-q4"
+version = "0.1.1"
+description = "CCHC Assessment Debugging Q4 - fixed"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+dependencies = [
+    "dash",
+    "pandas",
+    "numpy"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
